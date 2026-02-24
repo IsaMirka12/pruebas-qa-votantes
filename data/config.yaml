@@ -1,0 +1,7 @@
+environments:
+  prod:
+    base_url: "https://administrador.cooperativasanviator.org.pe/"
+users:
+  admin:
+    username: "paulo@admin.pe"
+    password: "@pau1997"
